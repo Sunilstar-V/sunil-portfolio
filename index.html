@@ -54,6 +54,8 @@ nav .container{display:flex;justify-content:space-between;align-items:center}
 .stat-num{font-size:30px;font-weight:800;color:var(--accent2)}
 .stat-label{font-size:12px;color:var(--text3);margin-top:4px;line-height:1.4}
 
+.proj-shot{width:100%;border-radius:12px;border:1px solid var(--border);margin:18px 0 4px;display:block}
+.proj-cap{font-size:12px;color:var(--text3);margin-bottom:6px}
 .home-section{padding:64px 0;border-top:1px solid var(--border)}
 .home-section h2{font-size:24px;font-weight:700;margin-bottom:20px}
 .home-section p{font-size:15px;color:var(--text2);max-width:700px;line-height:1.9;margin-bottom:14px}
@@ -184,19 +186,18 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <section class="hero">
 <div class="container">
 <div class="hero-inner">
-<div class="hero-badge"><span class="pulse"></span> Available for roles</div>
 <h1>I build <span class="grad">AI agents</span> that give people independence.</h1>
-<p class="hero-desc">Lead AI & Head of Products at MindStorms, UK. MSc Advanced Computer Science at Northumbria University. Published researcher. Startup founder. Turning spoken words and brain signals into actions for people who need it most.</p>
+<p class="hero-desc">Lead AI &amp; Head of Products at MindStorms, UK. MSc Advanced Computer Science at Northumbria University. Published researcher, startup founder, and team lead on a client delivery now with a global manufacturer's board. Turning spoken words and brain signals into actions for people who need it most.</p>
 <div class="hero-btns">
 <a class="btn btn-p" onclick="go('contact')">Get in touch</a>
 <a class="btn btn-o" href="https://github.com/Sunilstar-V" target="_blank" rel="noopener">GitHub</a>
 <a class="btn btn-o" href="https://www.linkedin.com/in/nenavath-sunil/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 <div class="stats-row">
-<div class="stat-card"><div class="stat-num">12+</div><div class="stat-label">Months production AI experience</div></div>
+<div class="stat-card"><div class="stat-num">15+</div><div class="stat-label">Months production AI experience</div></div>
 <div class="stat-card"><div class="stat-num">50K+</div><div class="stat-label">Samples in LLM fine-tuning</div></div>
 <div class="stat-card"><div class="stat-num">369+</div><div class="stat-label">Registered agent actions</div></div>
-<div class="stat-card"><div class="stat-num">100+</div><div class="stat-label">Users across AI systems</div></div>
+<div class="stat-card"><div class="stat-num">998</div><div class="stat-label">Automated tests on the Gates client build</div></div>
 </div>
 </div>
 </div>
@@ -208,11 +209,11 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <section class="home-section">
 <h2>Latest</h2>
 <div class="latest-card">
-<img src="Thrive_finalists.jpeg" alt="THRIVE FutureWorks Challenge 2026 finalists announcement featuring Sunil Nenavath" loading="lazy" onerror="this.style.display='none'">
+<img src="gates_app.jpg" alt="Digital Measurement Capture app built for Gates Engineering, showing the first-pass yield dashboard and the mobile measurement entry screen" loading="lazy" onerror="this.style.display='none'">
 <div class="latest-body">
-<div class="tl-date">October 2026</div>
-<h3>National finalist — THRIVE FutureWorks Challenge</h3>
-<p>One of four national finalists in a challenge presented by IBM and EY, an initiative by Saarathee. I pitched VoxAI as workplace-inclusion technology to an EY-hosted jury in the Hiring category.</p>
+<div class="tl-date">December 2026</div>
+<h3>Gates Engineering is taking our app to its management board</h3>
+<p>I led a five-person MSc team that replaced Gates' paper measurement cards with a web app across seven roles. After the final presentation and live demo, Gates agreed to take it to its management board for deployment.</p>
 </div>
 </div>
 </section>
@@ -220,11 +221,12 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <!-- About -->
 <section class="home-section">
 <h2 style="font-size:28px">Researcher. Builder. Founder.</h2>
-<p>I work across the full spectrum of AI — from research to product to business. At MindStorms, I lead AI development for a BCI-powered companion that turns speech and brain signals into actions for people living with ALS. I also own the product roadmap, build the financial and operating models for fundraising, and present to investors and advisors.</p>
-<p>Separately, I founded VoxAI — a voice-first AI companion for people with motor and speech impairments. It has a working installable app, 369+ registered actions, a Springer publication, a UK patent draft, and recognition from Samsung, COMEUP Korea, FITT IIT Delhi, T-Hub, the TATA accelerator and THRIVE FutureWorks.</p>
-<p>I'm also building an EEG imagined-speech decoder: five phrases, 52.9% accuracy for the best participant against a 20% chance level, rising to 72.1% when the model answers only when it's confident. The part I'm proudest of is a problem I caught — an electrode-drift artifact that had inflated my early numbers, which I traced, removed and re-tuned around before trusting any result.</p>
-<p>On the business side, I've built multi-year financial and operating models, led investor engagement through Venture.Community Sheffield and ecosystem partners like Carbon 13 and T-Hub Hyderabad, and presented pitch decks to board members, advisors and early-stage investors. I bridge the gap between what gets built and what gets funded.</p>
-<p>Originally from Hyderabad, India. Based in Newcastle, UK.</p>
+<p>The people I build for haven't lost their thoughts or their desire to connect. They've lost the channel. Since 2022 I've been building it back — first by voice, now through brain signals.</p>
+<p>That work has taken me from a student project in Hyderabad to peer-reviewed research, an award backed by EY and IBM, and software a global manufacturer is now taking to its board.</p>
+<p>At MindStorms I lead AI development for a BCI-powered companion for people living with ALS, and own the product roadmap, the financial models and the investor-facing materials. Separately I founded VoxAI, a voice-first companion with a working installable app, 369+ registered actions, a Springer publication and a UK patent draft.</p>
+<p>The EEG work runs on two tracks. On a public 64-channel benchmark the decoder reaches 52.9% across five imagined phrases against a 20% chance level, rising to 72.1% when it answers only the trials it is confident about. On live 8-channel hardware it decodes at chance, and I say so — that result stands after an independent audit and several rounds of fixing my own pipeline.</p>
+<p>I'd rather report an honest number than an impressive one. The work I'm proudest of is an artifact I caught in my own early results: electrode drift was inflating the figures, so I traced it, removed it and replaced every number that depended on it.</p>
+<p>Originally from Hyderabad, India. Based in Newcastle, UK. Outside work, you might spot me in the background of UK film and TV.</p>
 </section>
 
 <!-- Highlights -->
@@ -234,6 +236,8 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <div class="hl-card"><div class="hl-title">Published researcher</div><div class="hl-desc">Peer-reviewed paper at Springer ICDSAI 2025 on voice-controlled AI assistants.</div></div>
 <div class="hl-card"><div class="hl-title">UK patent draft</div><div class="hl-desc">Patent specification for VoxAI with 15 claims and 6 formal drawings, covering the voice companion architecture.</div></div>
 <div class="hl-card"><div class="hl-title">Imagined-speech decoding</div><div class="hl-desc">EEG decoder for five imagined phrases: 52.9% for the best participant (chance 20%), 72.1% when confident — after finding and removing an artifact in my own early results.</div></div>
+<div class="hl-card"><div class="hl-title">Industry delivery at Gates Engineering</div><div class="hl-desc">Led a five-person team that replaced paper measurement cards with a web app across seven roles. 998 automated tests, React and FastAPI on SQL Server, delivered in 12 weeks. Gates is taking it to its management board for deployment.</div></div>
+<div class="hl-card"><div class="hl-title">Live EEG hardware, honestly reported</div><div class="hl-desc">Three weeks on an 8-channel g.tec Unicorn. Built the acquisition pipeline, found and fixed three confounds including one that produced 67% accuracy from trial order alone, and reported the decoding result as chance.</div></div>
 <div class="hl-card"><div class="hl-title">National and international recognition</div><div class="hl-desc">THRIVE FutureWorks national finalist (IBM × EY), Samsung Solve for Tomorrow (Top 30 of 70K+), COMEUP Stars Korea (Top 50), HPAIR 2024, the TATA accelerator and T-Hub.</div></div>
 <div class="hl-card"><div class="hl-title">Venture.Community Fellow</div><div class="hl-desc">Active participant at Venture.Community Sheffield — business model development, sales strategy and go-to-market training alongside the technical build.</div></div>
 <div class="hl-card"><div class="hl-title">Fundraising and financial modelling</div><div class="hl-desc">Built multi-year financial models, operating cost projections, burn and runway analysis, and investor pitch decks for MindStorms' fundraising round.</div></div>
@@ -253,6 +257,11 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <h3>Founder</h3>
 <div class="rc-sub">VoxAI · 2022 – Present</div>
 <p>Solo-built a voice-first AI companion with 369+ actions, an on-device conversational model and a working installable desktop app. Springer publication and UK patent draft.</p>
+</div>
+<div class="role-card">
+<h3>Team Manager, Team Calibre</h3>
+<div class="rc-sub">Gates Engineering &amp; Services UK · Oct – Dec 2026</div>
+<p>Led five MSc students building a digital measurement capture app for Gates' Cramlington plant. Sole client contact, technical lead and integrator. Handed over December 2026; now with Gates' management board.</p>
 </div>
 <div class="role-card">
 <h3>MSc Advanced Computer Science</h3>
@@ -285,12 +294,12 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <div class="nav-cards">
 <div class="nav-card" onclick="go('experience')">
 <h3>Experience</h3>
-<p>3 role progressions at MindStorms · VoxAI founding · fundraising · accelerators</p>
+<p>3 role progressions at MindStorms · Gates client delivery · VoxAI founding · fundraising</p>
 <div class="arrow">→</div>
 </div>
 <div class="nav-card" onclick="go('projects')">
 <h3>Projects</h3>
-<p>EEG imagined-speech decoding · LLM training · voice agents · companion UI</p>
+<p>EEG imagined-speech decoding · Gates industry app · LLM training · voice agents</p>
 <div class="arrow">→</div>
 </div>
 <div class="nav-card" onclick="go('skills')">
@@ -320,10 +329,24 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <div class="page-header">
 <div class="back-btn" onclick="go('home')">← Home</div>
 <div class="page-title">Experience</div>
-<p class="page-headline">From intern to <span class="grad">leading AI, product and fundraising</span> — in seven months.</p>
+<p class="page-headline">From intern to <span class="grad">leading AI, product and client delivery</span> — in seven months.</p>
 </div>
 
 <div class="role-timeline">
+<div class="role-group">
+<div class="role-date">Oct 2026 – Dec 2026</div>
+<div class="role-t">Team Manager, Team Calibre</div>
+<div class="role-co">Gates Engineering &amp; Services UK · MSc Advanced Practice</div>
+<ul class="role-bullets">
+<li>Led five MSc students over 12 weeks to replace the paper Form-166 measurement cards used to record every hose assembly at Gates' Cramlington plant with a web app running on Gates' own network and database.</li>
+<li>Sole point of contact for the client: weekly progress updates, turning feedback into changes, and presenting the final demo on 8 December 2026.</li>
+<li>Technical lead and integrator — reviewed and merged every pull request, integrated five people's work, and kept both CI checks green on the main branch.</li>
+<li>Delivered end to end: the quality review flow, the form builder with Spanish wording and tolerance notes, saved searches, the admin Users screen, the dashboard redesign, the requirements traceability matrix and the handover guide.</li>
+<li>998 automated tests across a React/TypeScript front end and a FastAPI back end on SQL Server, with Docker Compose deployment and GitHub Actions on every pull request.</li>
+<li>Gates agreed to take the app to its management board for deployment. Source code and guides handed over on 16 December 2026.</li>
+</ul>
+</div>
+
 <div class="role-group">
 <div class="role-date">Apr 2026 – Present</div>
 <div class="role-t">Lead AI & Head of Products</div>
@@ -407,8 +430,32 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 <li>Best participant: 52.9% accuracy across five phrases (chance 20%), rising to 72.1% when the model answers only its most confident 40% of trials</li>
 <li>Question-conditioned decoding: a Bayesian prior narrows replies to those a question can admit, with "help me" always available — a simulated six-question carer conversation got 5 right with zero wrong outputs</li>
 <li>Hardware feasibility: a published 8-electrode montage reached 51.4% mean selective accuracy against 53.6% with all 64 channels; built a real-time LSL streaming decoder, validated at chance on synthetic noise</li>
+<li>Live hardware, three weeks on an 8-channel g.tec Unicorn: built the acquisition stack from scratch — LSL streaming, continuous recording with a timestamped event log, per-channel quality gating and a pre-session contact check that measures raw mains pickup on every electrode</li>
+<li>Found three confounds in my own protocol and fixed each at source. A model given only the trial number, and no EEG at all, scored 67% on two classes; block randomisation dropped it to 23.8% against 33% chance. Filter ringing at epoch edges was inflating amplitude readings. Five of eight electrodes carried 86-94% mains in the raw signal while the gelled three carried 2%</li>
+<li>Commissioned an independent audit: eight pre-registered methods, 1,000 label permutations each. It confirmed the recording chain captures real cortical activity (occipital alpha modulation during the task, p = 0.00075) and confirmed no decoding</li>
+<li>Live 8-channel decoding is at chance, and that is what I report. Nobody has demonstrated imagined speech at this channel count; two groups have published that they could not reproduce it</li>
 </ul>
+<img class="proj-shot" src="eeg_session.jpg" alt="Live EEG recording session with a g.tec Unicorn 8-channel headset" loading="lazy" onerror="this.style.display='none'">
+<div class="proj-cap">Live session on the 8-channel g.tec Unicorn. The figure on screen is the settling check, waiting for signal amplitude to stabilise before recording starts.</div>
 <div class="proj-stack"><span>Python</span><span>PyTorch</span><span>EEGNet</span><span>braindecode</span><span>MNE</span><span>LSL</span></div>
+</div>
+
+<div class="proj-item">
+<span class="proj-tag">Full-stack · Industry client · Team lead</span>
+<div class="proj-name">Digital Measurement Capture — Gates Engineering &amp; Services UK</div>
+<p class="proj-oneliner">A web app replacing the paper measurement cards used to record every hose assembly at Gates' Cramlington plant. Led a five-person team over 12 weeks.</p>
+<ul class="proj-points">
+<li>Seven roles, each seeing only what it needs: operators enter each value once with instant range checking, quality sign off per assembly end, team leaders make the final decision with a PIN, managers search and export, engineers version the card forms and tolerances</li>
+<li>React and TypeScript on FastAPI and SQL Server, with Alembic migrations, Docker Compose deployment and GitHub Actions running backend and frontend checks on every pull request</li>
+<li>998 automated tests, all passing. 14 screens, 51 API endpoints, 17 tables, 2 languages, around 26,000 lines of application code</li>
+<li>Values are never overwritten: every change keeps its history and every action records who did it and when. PINs stored as hashes, accounts lock after five failures, the server refuses to start in production with a weak secret</li>
+<li>Reviewed and merged every pull request, integrated the team's work, and ran a 14-step end-to-end check of the whole operator-to-manager flow before the live demo</li>
+<li>Found during handover that a fresh production install had no way to create its first admin, since production blocks the demo accounts. Added a one-time first-admin command with 16 tests, proven on a clean production database</li>
+<li>Outcome: after the final presentation and demo on 8 December, Gates agreed to take the app to its management board for deployment. I produced six short board clips, one per role</li>
+</ul>
+<img class="proj-shot" src="gates_app.jpg" alt="Measurement Capture app: first-pass yield dashboard on desktop and measurement entry on mobile" loading="lazy" onerror="this.style.display='none'">
+<div class="proj-cap">Dashboard and mobile entry, demo data only. Results are shown by shift, never by person.</div>
+<div class="proj-stack"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>SQL Server</span><span>Docker</span><span>GitHub Actions</span></div>
 </div>
 
 <div class="proj-item">
@@ -542,13 +589,14 @@ footer{padding:32px 0;text-align:center;font-size:12px;color:var(--text3);border
 
 <div class="contact-box">
 <p class="page-headline">The best technology <span class="grad">disappears</span> into the life it improves.</p>
-<p>Whether it's a role in AI/ML engineering, a research collaboration, an investment conversation, or just a chat about building AI for good — I'd love to hear from you.</p>
+<p>The people I build for haven't lost their thoughts or their desire to connect. They've lost the channel. I'm building it back — by voice, and now through brain signals. If that's work you want to talk about, whether it's a role, a research collaboration or an investment conversation, I'd like to hear from you.</p>
 <div class="contact-grid">
 <a href="mailto:sunilstar7852@gmail.com" class="contact-btn">sunilstar7852@gmail.com</a>
 <a href="tel:+447352675303" class="contact-btn">+44 7352 675303</a>
 <a href="https://www.linkedin.com/in/nenavath-sunil/" class="contact-btn" target="_blank" rel="noopener">LinkedIn</a>
 <a href="https://github.com/Sunilstar-V" class="contact-btn" target="_blank" rel="noopener">GitHub</a>
 <a href="https://teamvoxai.netlify.app/" class="contact-btn" target="_blank" rel="noopener">VoxAI</a>
+<a href="Sunil_Nenavath_CV.pdf" class="contact-btn" target="_blank" rel="noopener">Download CV</a>
 </div>
 </div>
 </div>
